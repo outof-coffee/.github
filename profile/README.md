@@ -9,4 +9,4 @@ We're a small team of developers and other technically-minded folks building pro
 
 # Support
 
-Find our Discord server and an invitation to join over on Bluesky - @discord.coffee.team 
+Find our Discord server and an invitation to join over on Bluesky - [@discord.coffee.team](https://bsky.app/profile/discord.coffee.team) 
